@@ -1,24 +1,24 @@
 {
   "padro": {
-    "periode": "2025",
+    "periode": "2026",
     "municipi": {
       "nom": "Castelló de la Plana",
-      "poblacio": 183711.0,
-      "variacio_anual": 3332.0,
-      "variacio_anual_pct": 1.85,
-      "densitat_hab_km2": 1688.8,
+      "poblacio": 188045.0,
+      "variacio_anual": 4334.0,
+      "variacio_anual_pct": 2.36,
+      "densitat_hab_km2": 1728.7,
       "superficie_km2": 108.78
     },
     "provincia": {
       "nom": "Castelló",
-      "poblacio": 627173.0
+      "poblacio": 641556.0
     },
     "comunitat": {
       "nom": "Comunitat Valenciana",
       "poblacio": 5058138.0
     },
     "pct_municipi_provincia": 29.3,
-    "pct_provincia_comunitat": 12.4
+    "pct_provincia_comunitat": 12.7
   },
   "cens": {
     "_periode": "2021",
