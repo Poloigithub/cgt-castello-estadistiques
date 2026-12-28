@@ -1,50 +1,50 @@
 {
-  "last_run": "2026-12-21T12:30:08.775415+00:00",
+  "last_run": "2026-12-28T13:49:11.243406+00:00",
   "datasets": {
     "epa": {
-      "last_updated": "2026-12-21T12:30:22.911838+00:00",
+      "last_updated": "2026-12-28T13:49:23.806779+00:00",
       "last_data_period": "2026T3",
       "source": "INE",
       "status": "ok"
     },
     "epa_comarques": {
-      "last_updated": "2026-12-21T12:30:29.505700+00:00",
+      "last_updated": "2026-12-28T13:49:29.885301+00:00",
       "last_data_period": "2026T3",
       "source": "GVA-ARGOS (PEGV)",
       "status": "ok"
     },
     "ipc": {
-      "last_updated": "2026-12-21T12:30:11.110053+00:00",
+      "last_updated": "2026-12-28T13:49:13.113667+00:00",
       "last_data_period": "2026-11",
       "source": "INE",
       "status": "ok"
     },
     "demografia": {
-      "last_updated": "2026-12-21T12:30:36.360366+00:00",
+      "last_updated": "2026-12-28T13:49:36.160344+00:00",
       "last_data_period": "2026",
       "source": "INE / GVA-ARGOS",
       "status": "ok"
     },
     "empreses": {
-      "last_updated": "2026-12-21T12:31:17.767893+00:00",
+      "last_updated": "2026-12-28T13:50:12.809864+00:00",
       "last_data_period": "?",
       "source": "INE-DIRCE",
       "status": "ok"
     },
     "cost_laboral": {
-      "last_updated": "2026-12-21T12:30:31.691832+00:00",
+      "last_updated": "2026-12-28T13:49:31.831902+00:00",
       "last_data_period": "2026T3",
       "source": "INE-ETCL",
       "status": "ok"
     },
     "salaris": {
-      "last_updated": "2026-12-21T12:30:33.867626+00:00",
+      "last_updated": "2026-12-28T13:49:33.752912+00:00",
       "last_data_period": "2024",
       "source": "INE-EES",
       "status": "ok"
     },
     "smi": {
-      "last_updated": "2026-12-21T12:30:11.214495+00:00",
+      "last_updated": "2026-12-28T13:49:13.233393+00:00",
       "last_data_period": "2026",
       "source": "Ministerio de Trabajo / BOE",
       "status": "manual"
